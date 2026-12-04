@@ -3,36 +3,60 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Товар</title>
-  <meta name="description" content="Интернет-магазин виниловых пластинок Groove Room">
+  <title>Карточка товара — Groove Room</title>
+  <meta name="description" content="Описание, характеристики и цена виниловой пластинки">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header class="site-header">
     <div class="site-header__inner">
-      <a class="site-header__logo" href="index.html">Groove Room</a>
+      <a class="site-header__logo" href="index.html">
+        <img class="site-header__logo-img" src="images/logo.svg" alt="" width="52" height="52">
+        <span class="site-header__logo-text">Groove<br>Room</span>
+      </a>
       <nav class="site-nav" aria-label="Основная навигация">
         <ul class="site-nav__list">
-          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="index.html">Главная</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="product.html">Товар</a></li>
+          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="product.html" aria-current="page">Товар</a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="order.html">Заявка</a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
         </ul>
       </nav>
+      <a class="site-header__cart" href="order.html" aria-label="Оставить заявку">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      </a>
     </div>
   </header>
 
   <main>
-    <section class="hero" id="hero">
-      <h1 class="hero__title">Винил, который стоит слушать</h1>
-      <p class="hero__text">Новые и коллекционные пластинки с доставкой по России.</p>
-      <a class="button" href="catalog.html">В каталог</a>
-    </section>
+    <h1>Blue Hour</h1>
   </main>
 
-  <footer class="site-footer">
-    <p>© 2026 Groove Room</p>
+  <footer class="site-footer" id="contacts">
+    <div class="site-footer__inner">
+      <a class="site-header__logo site-footer__logo" href="index.html">
+        <img class="site-header__logo-img" src="images/logo.svg" alt="" width="52" height="52">
+        <span class="site-header__logo-text">Groove<br>Room</span>
+      </a>
+      <nav class="site-footer__nav" aria-label="Нижняя навигация">
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-footer__link" href="index.html#advantages">Преимущества</a></li>
+          <li><a class="site-footer__link" href="index.html#popular">Новинки</a></li>
+          <li><a class="site-footer__link" href="order.html">Заявка</a></li>
+          <li><a class="site-footer__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <address class="site-footer__address">
+        г. Москва, ул. Виниловая, 1<br>
+        <a class="site-footer__link" href="tel:+74950000000">+7 (495) 000-00-00</a>
+      </address>
+    </div>
+    <p class="site-footer__copy">© 2026 Groove Room</p>
   </footer>
 </body>
 </html>

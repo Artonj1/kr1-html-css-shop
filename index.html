@@ -4,35 +4,146 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Главная — Groove Room</title>
-  <meta name="description" content="Интернет-магазин виниловых пластинок Groove Room">
+  <meta name="description" content="Groove Room — интернет-магазин виниловых пластинок: новинки, джаз, соул, электроника и рок">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  
   <header class="site-header">
     <div class="site-header__inner">
-      <a class="site-header__logo" href="index.html">Groove Room</a>
+      <a class="site-header__logo" href="index.html">
+        <img class="site-header__logo-img" src="images/logo.svg" alt="" width="52" height="52">
+        <span class="site-header__logo-text">Groove<br>Room</span>
+      </a>
       <nav class="site-nav" aria-label="Основная навигация">
         <ul class="site-nav__list">
-          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="index.html">Главная</a></li>
+          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="index.html" aria-current="page">Главная</a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="product.html">Товар</a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="order.html">Заявка</a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
         </ul>
       </nav>
+      <a class="site-header__cart" href="order.html" aria-label="Оставить заявку">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      </a>
     </div>
   </header>
 
   <main>
     <section class="hero" id="hero">
-      <h1 class="hero__title">Винил, который стоит слушать</h1>
-      <p class="hero__text">Новые и коллекционные пластинки с доставкой по России.</p>
-      <a class="button" href="catalog.html">В каталог</a>
+      <div class="hero__content">
+        <h1 class="hero__title">Найдите свою следующую любимую пластинку.</h1>
+        <p class="hero__text">Тщательно отобранный винил для тех, кто умеет слушать.</p>
+        <a class="button" href="catalog.html">Смотреть винил →</a>
+      </div>
+      <img class="hero__image" src="images/hero-vinyl.svg" alt="Виниловая пластинка с красной этикеткой" width="480" height="480">
+    </section>
+
+    <section class="section" id="popular">
+      <div class="section__head">
+        <h2 class="section__title">Только что поступили</h2>
+        <a class="section__link" href="catalog.html">Смотреть все →</a>
+      </div>
+      <ul class="product-list">
+        <li class="product-list__item">
+        <article class="product-card">
+          <span class="product-card__badge">Новинка</span>
+          <img class="product-card__image" src="images/cover-blue-hour.svg" alt="Обложка альбома Blue Hour: луна над тёмными холмами" width="300" height="300">
+          <h3 class="product-card__title">Blue Hour</h3>
+          <p class="product-card__artist">The Meridian</p>
+          <p class="product-card__price">2 900 ₽</p>
+          <a class="product-card__button" href="product.html">Подробнее →</a>
+        </article>
+        </li>
+        <li class="product-list__item">
+        <article class="product-card">
+          <img class="product-card__image" src="images/cover-soft-focus.svg" alt="Обложка альбома Soft Focus: чёрные арки на бежевом фоне" width="300" height="300">
+          <h3 class="product-card__title">Soft Focus</h3>
+          <p class="product-card__artist">June Fields</p>
+          <p class="product-card__price">2 600 ₽</p>
+          <a class="product-card__button" href="product.html">Подробнее →</a>
+        </article>
+        </li>
+        <li class="product-list__item">
+        <article class="product-card">
+          <span class="product-card__badge">Хит</span>
+          <img class="product-card__image" src="images/cover-after-the-rain.svg" alt="Обложка альбома After The Rain: тёмное растение на красном фоне" width="300" height="300">
+          <h3 class="product-card__title">After The Rain</h3>
+          <p class="product-card__artist">The Side Streets</p>
+          <p class="product-card__price">3 100 ₽</p>
+          <a class="product-card__button" href="product.html">Подробнее →</a>
+        </article>
+        </li>
+        <li class="product-list__item">
+        <article class="product-card">
+          <img class="product-card__image" src="images/cover-night-drive.svg" alt="Обложка альбома Night Drive: тёмный квадрат на чёрном фоне" width="300" height="300">
+          <h3 class="product-card__title">Night Drive</h3>
+          <p class="product-card__artist">Studio North</p>
+          <p class="product-card__price">2 800 ₽</p>
+          <a class="product-card__button" href="product.html">Подробнее →</a>
+        </article>
+        </li>
+      </ul>
+      <ul class="genre-list" aria-label="Жанры">
+        <li><a class="genre-list__link genre-list__link--active" href="catalog.html">Все пластинки</a></li>
+        <li><a class="genre-list__link" href="catalog.html">Джаз</a></li>
+        <li><a class="genre-list__link" href="catalog.html">Соул</a></li>
+        <li><a class="genre-list__link" href="catalog.html">Электроника</a></li>
+        <li><a class="genre-list__link" href="catalog.html">Рок</a></li>
+      </ul>
+    </section>
+
+    <section class="banner">
+      <div class="banner__content">
+        <h2 class="banner__title">Хорошая музыка.<br>Отличное звучание.</h2>
+        <p class="banner__text">Находите пластинки, которые стоит хранить.</p>
+      </div>
+    </section>
+
+    <section class="section" id="advantages">
+      <h2 class="section__title">Почему Groove Room</h2>
+      <ul class="advantages">
+        <li class="advantages__item">
+          <h3 class="advantages__title">Проверено на слух</h3>
+          <p class="advantages__text">Каждая пластинка прослушана, состояние конверта и винила честно описано.</p>
+        </li>
+        <li class="advantages__item">
+          <h3 class="advantages__title">Бережная упаковка</h3>
+          <p class="advantages__text">Пластинки едут в жёстких картонных конвертах и не гнутся в дороге.</p>
+        </li>
+        <li class="advantages__item">
+          <h3 class="advantages__title">Быстрая доставка</h3>
+          <p class="advantages__text">Отправляем по России в течение двух рабочих дней после заявки.</p>
+        </li>
+      </ul>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <p>© 2026 Groove Room</p>
+  <footer class="site-footer" id="contacts">
+    <div class="site-footer__inner">
+      <a class="site-header__logo site-footer__logo" href="index.html">
+        <img class="site-header__logo-img" src="images/logo.svg" alt="" width="52" height="52">
+        <span class="site-header__logo-text">Groove<br>Room</span>
+      </a>
+      <nav class="site-footer__nav" aria-label="Нижняя навигация">
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-footer__link" href="index.html#advantages">Преимущества</a></li>
+          <li><a class="site-footer__link" href="index.html#popular">Новинки</a></li>
+          <li><a class="site-footer__link" href="order.html">Заявка</a></li>
+          <li><a class="site-footer__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <address class="site-footer__address">
+        г. Москва, ул. Виниловая, 1<br>
+        <a class="site-footer__link" href="tel:+74950000000">+7 (495) 000-00-00</a>
+      </address>
+    </div>
+    <p class="site-footer__copy">© 2026 Groove Room</p>
   </footer>
 </body>
 </html>
